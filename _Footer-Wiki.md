@@ -1,8 +1,3 @@
-Welcome to the Venge Bugs Wiki, a structured documentation space dedicated to tracking and organizing technical issues found in Venge.io.
-This wiki serves as a centralized reference built from internal testing processes. It is designed to document discovered bugs in a clear, consistent format, making it easier to understand how issues occur, how they can be reproduced and how they evolve across different updates.
-
-<br>
-
 ## Checklist
 
 Checklist.md section contains a structured checklist of known and reported issues observed across different areas of Venge.io. The purpose of this list is to provide a clear and organized overview of recurring technical problems, grouped by system and gameplay components.
