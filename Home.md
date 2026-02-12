@@ -1,1 +1,2 @@
-Welcome to the Venge-Bugs wiki!
+Welcome to the Venge Bugs Wiki, a structured documentation space dedicated to tracking and organizing technical issues found in Venge.io.
+This wiki serves as a centralized reference built from internal testing processes. It is designed to document discovered bugs in a clear, consistent format, making it easier to understand how issues occur, how they can be reproduced and how they evolve across different updates.
